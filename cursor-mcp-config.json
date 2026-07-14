@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wow-vanilla": {
+      "command": "/ABSOLUTE/PATH/TO/wow-vanilla-mcp/.venv/bin/wow-vanilla-mcp",
+      "cwd": "/ABSOLUTE/PATH/TO/wow-vanilla-mcp"
+    }
+  }
+}

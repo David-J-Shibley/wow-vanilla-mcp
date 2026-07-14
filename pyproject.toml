@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wow-vanilla-mcp"
+version = "0.1.0"
+description = "MCP server for Vanilla WoW (1.12) API documentation — search functions, categories, protection flags, and wiki links"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "David Shibley"}
+]
+keywords = [
+    "mcp",
+    "model-context-protocol",
+    "world-of-warcraft",
+    "wow",
+    "vanilla",
+    "classic",
+    "addon",
+    "lua",
+]
+dependencies = [
+    "mcp[cli]>=1.3.0",
+]
+
+[project.scripts]
+wow-vanilla-mcp = "wow_vanilla_mcp.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/David-J-Shibley/wow-vanilla-mcp"
+Source = "https://vanilla-wow-archive.fandom.com/wiki/World_of_Warcraft_API"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wow_vanilla_mcp = ["data/*.json"]
